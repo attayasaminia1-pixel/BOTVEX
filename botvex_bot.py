@@ -42,8 +42,8 @@ from telegram.ext import (
 )
 
 # ----------------------------- CONFIG -----------------------------------------
-TOKEN = os.getenv("9112599745:AAHk_PIxmUJXrsJ8kGPVZl0bwCTKw_EeN-4", "9112599745:AAHk_PIxmUJXrsJ8kGPVZl0bwCTKw_EeN-4").strip()
-ADMIN_IDS = {int(x) for x in os.getenv("8546296045", "8546296045").split(",") if x.strip().isdigit()}
+TOKEN = os.getenv("BOT_TOKEN", "").strip()
+ADMIN_IDS = {int(x) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip().isdigit()}
 DB_PATH = os.getenv("DB_PATH", "botvex.sqlite3")
 SHOP_NAME = os.getenv("SHOP_NAME", "BOTVEX")
 CURRENCY = os.getenv("CURRENCY", "تومان")
